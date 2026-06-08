@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@import '@fontsource/raleway/300.css';
+@import '@fontsource/raleway/400.css';
+@import '@fontsource/raleway/400-italic.css';
+@import '@fontsource/raleway/600.css';
+@import '@fontsource/raleway/700.css';
+@import '@fontsource/raleway/800.css';
+@import '@fontsource/outfit/300.css';
+@import '@fontsource/outfit/400.css';
+@import '@fontsource/outfit/500.css';
+
+@theme {
+  /* Shadow Grey - darkest, main backgrounds */
+  --color-navy: #2d232e;
+  /* Gunmetal - alternating section bg */
+  --color-navy-mid: #474448;
+  /* Taupe Grey - subtle variation */
+  --color-navy-light: #534b52;
+  /* Bone - accent, interactive elements, highlights */
+  --color-gold: #e0ddcf;
+  /* Bone light - hover state */
+  --color-gold-light: #ece9dc;
+  /* Parchment - primary text */
+  --color-cream: #f1f0ea;
+  /* Derived warm muted for secondary text */
+  --color-muted: #9a9398;
+
+  --font-display: 'Raleway', system-ui, sans-serif;
+  --font-body: 'Outfit', system-ui, sans-serif;
+}
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-navy);
+    color: var(--color-cream);
+    font-family: var(--font-body);
+    margin: 0;
+  }
+
+  ::selection {
+    background-color: var(--color-gold);
+    color: var(--color-navy);
+  }
+
+  ::-webkit-scrollbar {
+    width: 3px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-navy);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(224, 221, 207, 0.3);
+  }
+}
